@@ -1,0 +1,13 @@
+# Python virtual environment & compiled bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Temporary structural biology files
+*.pdb
+*.pka
+*.propka_input
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
