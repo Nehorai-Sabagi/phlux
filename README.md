@@ -1,31 +1,56 @@
-# 🧬 pHLUX: Protein Electrostatic Translocation Stability Engine
+# pHLUX ⚡🧬
 
-**High-throughput in silico biophysical platform for quantifying protein electrostatic stability across cellular compartments.**
+A fast python engine for profiling how protein electrostatics hold up when a structure moves between cellular compartments with different pH and ionic strength.
 
 ![Status](https://img.shields.io/badge/status-pre--alpha-blue)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-## Overview
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/23bcb647-190c-4585-851c-33e8524c592a">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/23bcb647-190c-4585-851c-33e8524c592a">
+    <img width="380" height="380" alt="phlux_protein_transparent" src="https://github.com/user-attachments/assets/23bcb647-190c-4585-851c-33e8524c592a">
+  </picture>
+</div>
 
-Proteins routinely translocate across cellular compartments with sharply contrasting pH and ionic strength (e.g., blood plasma pH 7.4 to lysosomal lumen pH 4.7, or chloroplast stroma pH 8.0 to plant vacuole pH 5.2). These shifts alter residue titration states, breaking buried salt bridges and driving denaturation or aggregation.
 
-**pHLUX** computes signed, residue-level electrostatic stability shifts ($\Delta E_{\text{electrostatic}}$) using a vectorized Debye-Hückel framework coupled with empirical $pK_a$ prediction (**PROPKA 3**) and solvent accessibility (**FreeSASA**).
+## Why do we need it?
 
-## Key Capabilities
+Most structural electrostatics tools evaluate a protein at a single static pH - Full constant-pH molecular dynamics can capture transitions, but it is far too slow for screening variants, and most ML stability predictors are trained almost exclusively around neutral pH (7.0–7.4).
 
-- **Signed Differential Shock Mapping:** Distinguishes compartment-induced destabilization ($\Delta E > 0$) from acid/compartment-specific stabilization ($\Delta E < 0$).
-- **Charge-Centroid Precision:** Computes electrostatic distances between ionizable side-chain centroids rather than $C_\alpha$ atoms.
-- **Polymorphic Biological Presets:** Configuration-injected thermodynamic profiles for human/biologics (**SOMA**) and plant/agtech (**ROSA**) workflows.
-- **Decoupled Architecture:** Pure-Python biophysical `core` separated from the asynchronous `FastAPI` service layer for seamless batch benchmarking.
+**pHLUX** on the other hand, focuses specifically on the *transition* ($\Delta\text{State}$) — for example, blood plasma (pH 7.4) to lysosomal lumen (pH 4.7), or chloroplast stroma (pH 8.0) to plant vacuole (pH 5.2). Instead of treating the structure as static, it computes a signed, residue-level electrostatic shock metric (**SEISMA**, $\Delta E_{\text{electrostatic}}$) so you can tell which buried salt bridges destabilize ($\Delta E > 0$) and which actually stabilize ($\Delta E < 0$) in the target compartment.
 
-## Repository Structure
+I am super passionate about this project and cannot wait to see the value it brings to researchers in any area, buoinformaticians and the pharmaceutical industry (and ofc, any geek that ikes seeing biology popping up on his screen like magic).
+
+## Approach
+
+- **Side-chain charge centroids** instead of $C_\alpha$ distances, keeping salt-bridge geometry accurate.
+- **PROPKA 3 + FreeSASA** to estimate local residue $pK_a$ and continuous solvent-dependent dielectric screening ($\varepsilon_{\text{eff}}$).
+- **Vectorized NumPy/SciPy** Debye-Hückel calculations rather than nested Python loops.
+- **JSON environment presets** (`SOMA` for human/biologics compartments, `ROSA` for plant compartments) decoupled from the compute code.
+
+## Current status & roadmap
+
+This project is in active early development (pre-alpha).
+
+- [x] Repository layout and dependency setup
+- [ ] Built-in environment presets (`SOMA` for human biologics, `ROSA` for plant compartments and I am just getting started)
+- [ ] Immutable core data models (`CompartmentProfile`, `ResidueShock`, `TranslocationReport`)
+- [ ] Structure ingestion & cleanup (RCSB PDB, AlphaFold DB with pLDDT filtering, local mmCIF)
+- [ ] Continuous $\varepsilon_{\text{eff}}$ coupling (PROPKA 3 + FreeSASA)
+- [ ] Vectorized Debye-Hückel engine with side-chain charge centroids
+- [ ] PyMOL `.pml` script generation for B-factor heatmap visualization
+- [ ] Optional FastAPI wrapper for batch screening
+- [ ] Way more to come.. 🍳 
+
+## Repository layout as of now
 
 ```text
 phlux/
 ├── backend/
-│   ├── core/        # Pure biophysical compute engine & data contracts
-│   ├── api/         # FastAPI async REST layer (decoupled from core)
-│   └── presets/     # JSON thermodynamic compartment profiles (SOMA, ROSA)
-├── notebooks/       # Validation benchmarks (ProThermDB / Colab Pro)
-└── tests/           # Unit tests & biophysical regression suite
+│   ├── core/        # Pure-Python biophysical engine & data models
+│   ├── api/         # FastAPI service layer (kept decoupled from core)
+│   └── presets/     # Compartment thermodynamic profiles (JSON)
+├── notebooks/       # ProThermDB validation & benchmarks
+└── tests/           # pytest unit & regression tests
