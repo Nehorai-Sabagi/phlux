@@ -8,11 +8,13 @@ A fast python engine for profiling how protein electrostatics hold up when a str
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/23bcb647-190c-4585-851c-33e8524c592a">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/23bcb647-190c-4585-851c-33e8524c592a">
-    <img width="380" height="380" alt="phlux_protein_transparent" src="https://github.com/user-attachments/assets/23bcb647-190c-4585-851c-33e8524c592a">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/a8469bb8-ef31-4b86-93f0-039cfc3ca57e">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/a8469bb8-ef31-4b86-93f0-039cfc3ca57e">
+    <img width="380" height="380" alt="pHLUX SEISMA Live pH Translocation" src="https://github.com/user-attachments/assets/a8469bb8-ef31-4b86-93f0-039cfc3ca57e">
   </picture>
 </div>
+
+
 
 
 ## Why do we need it?
