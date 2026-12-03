@@ -1,0 +1,132 @@
+{
+  "SOMA": {
+    "blood_plasma": {
+      "label": "Blood Plasma / Extracellular",
+      "ph": 7.4,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "cytosol": {
+      "label": "Mammalian Cytosol",
+      "ph": 7.2,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "er_lumen": {
+      "label": "Endoplasmic Reticulum Lumen",
+      "ph": 7.2,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "trans_golgi": {
+      "label": "Trans-Golgi Network",
+      "ph": 6.0,
+      "ionic_strength_m": 0.14,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "early_endosome": {
+      "label": "Early Endosome (FcRn Binding)",
+      "ph": 6.0,
+      "ionic_strength_m": 0.14,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "late_endosome": {
+      "label": "Late Endosome",
+      "ph": 5.5,
+      "ionic_strength_m": 0.14,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "lysosome": {
+      "label": "Lysosomal Lumen",
+      "ph": 4.7,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "acidic_tme": {
+      "label": "Acidic Tumor Microenvironment",
+      "ph": 6.3,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Webb et al., 2011, Nat Rev Cancer 11:671-677"
+    },
+    "mito_ims": {
+      "label": "Mitochondrial Intermembrane Space",
+      "ph": 6.9,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "mito_matrix": {
+      "label": "Mitochondrial Matrix",
+      "ph": 7.9,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 310.15,
+      "reference": "Casey et al., 2010, Nat Rev Mol Cell Biol 11:50-61"
+    },
+    "gastric_fluid": {
+      "label": "Fasting Human Gastric Fluid",
+      "ph": 2.0,
+      "ionic_strength_m": 0.10,
+      "temperature_k": 310.15,
+      "reference": "Lindahl et al., 1997, Pharm Res 14:497-502"
+    }
+  },
+  "ROSA": {
+    "plant_cytosol": {
+      "label": "Plant Cytosol",
+      "ph": 7.4,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 298.15,
+      "reference": "Shen et al., 2013, Plant Cell 25:3533-3545"
+    },
+    "chloroplast_stroma": {
+      "label": "Chloroplast Stroma (Light)",
+      "ph": 8.0,
+      "ionic_strength_m": 0.12,
+      "temperature_k": 298.15,
+      "reference": "Kramer et al., 1999, Trends Plant Sci 4:349-354"
+    },
+    "thylakoid_lumen": {
+      "label": "Thylakoid Lumen (Light)",
+      "ph": 5.7,
+      "ionic_strength_m": 0.12,
+      "temperature_k": 298.15,
+      "reference": "Kramer et al., 1999, Trends Plant Sci 4:349-354"
+    },
+    "plant_vacuole": {
+      "label": "Plant Central Vacuole",
+      "ph": 5.2,
+      "ionic_strength_m": 0.20,
+      "temperature_k": 298.15,
+      "reference": "Shen et al., 2013, Plant Cell 25:3533-3545"
+    },
+    "apoplast": {
+      "label": "Plant Apoplast (Cell Wall Space)",
+      "ph": 5.3,
+      "ionic_strength_m": 0.05,
+      "temperature_k": 298.15,
+      "reference": "Grignon & Sentenac, 1991, Annu Rev Plant Physiol 42:103-128"
+    },
+    "vacuole_acidic_cam": {
+      "label": "Acidic CAM / Citrus Vacuole",
+      "ph": 3.2,
+      "ionic_strength_m": 0.25,
+      "temperature_k": 298.15,
+      "reference": "Luttge, 2004, Ann Bot 93:629-652"
+    },
+    "peroxisome": {
+      "label": "Plant Peroxisome",
+      "ph": 8.2,
+      "ionic_strength_m": 0.15,
+      "temperature_k": 298.15,
+      "reference": "Shen et al., 2013, Plant Cell 25:3533-3545"
+    }
+  }
+}
