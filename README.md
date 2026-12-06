@@ -36,10 +36,9 @@ I am super passionate about this project and cannot wait to see the value it bri
 
 This project is in active early development (pre-alpha).
 
-- [x] Repository layout and dependency setup
-- [ ] Built-in environment presets (`SOMA` for human biologics, `ROSA` for plant compartments and I am just getting started)
-- [ ] Immutable core data models (`CompartmentProfile`, `ResidueShock`, `TranslocationReport`)
-- [ ] Structure ingestion & cleanup (RCSB PDB, AlphaFold DB with pLDDT filtering, local mmCIF)
+- [x] Repository layout and dependency setup- [x] Built-in environment presets (`SOMA` for human biologics, `ROSA` for plant compartments and I am just getting started)
+- [x] Immutable core data models (`CompartmentProfile`, `ResidueShock`, `TranslocationReport`)
+- [x] Structure ingestion & cleanup (RCSB PDB, AlphaFold DB with pLDDT filtering, local mmCIF)
 - [ ] Continuous $\varepsilon_{\text{eff}}$ coupling (PROPKA 3 + FreeSASA)
 - [ ] Vectorized Debye-Hückel engine with side-chain charge centroids
 - [ ] PyMOL `.pml` script generation for B-factor heatmap visualization
