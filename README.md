@@ -23,7 +23,7 @@ Most structural electrostatics tools evaluate a protein at a single static pH - 
 
 **pHLUX** on the other hand, focuses specifically on the *transition* ($\Delta\text{State}$) — for example, blood plasma (pH 7.4) to lysosomal lumen (pH 4.7), or chloroplast stroma (pH 8.0) to plant vacuole (pH 5.2). Instead of treating the structure as static, it computes a signed, residue-level electrostatic shock metric (**SEISMA**, $\Delta E_{\text{electrostatic}}$) so you can tell which buried salt bridges destabilize ($\Delta E > 0$) and which actually stabilize ($\Delta E < 0$) in the target compartment.
 
-I am super passionate about this project and cannot wait to see the value it brings to researchers in any area, buoinformaticians and the pharmaceutical industry (and ofc, any geek that ikes seeing biology popping up on his screen like magic).
+I am super passionate about this project and cannot wait to see the value it may bring to researchers in any area involving proteins, bioinformaticians and the pharmaceutical industry (and ofc, any geek that likes seeing biology popping up on his screen like magic).
 
 ## Approach
 
@@ -36,7 +36,7 @@ I am super passionate about this project and cannot wait to see the value it bri
 
 This project is in active early development (pre-alpha).
 
-- [x] Repository layout and dependency setup- [x] Built-in environment presets (`SOMA` for human biologics, `ROSA` for plant compartments and I am just getting started)
+- [x] Repository layout and dependency setup- [x] Built-in environment presets (`SOMA` for human biologics, `ROSA` for plant compartments and I am JUST getting started).
 - [x] Immutable core data models (`CompartmentProfile`, `ResidueShock`, `TranslocationReport`)
 - [x] Structure ingestion & cleanup (RCSB PDB, AlphaFold DB with pLDDT filtering, local mmCIF)
 - [ ] Continuous $\varepsilon_{\text{eff}}$ coupling (PROPKA 3 + FreeSASA)
