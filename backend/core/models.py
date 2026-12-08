@@ -12,6 +12,11 @@ class CompartmentProfile:
     ionic_strength_m: float
     temperature_k: float = 310.15
     reference: str = ""
+    label: str = ""
+
+    def __post_init__(self) -> None:
+        if not self.label:
+            object.__setattr__(self, "label", self.name)
 
 
 @dataclass(frozen=True)

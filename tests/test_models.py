@@ -1,6 +1,7 @@
 """Unit tests for core biophysical data models."""
 
 from dataclasses import FrozenInstanceError
+
 import pytest
 
 from backend.core.models import (
@@ -11,7 +12,7 @@ from backend.core.models import (
 
 
 def test_compartment_profile_defaults() -> None:
-    """Verify default temperature (37C in Kelvin) and empty reference."""
+    """Verify default temperature, empty reference, and label fallback to name."""
     profile = CompartmentProfile(
         name="blood_plasma",
         ph=7.4,
@@ -19,6 +20,18 @@ def test_compartment_profile_defaults() -> None:
     )
     assert profile.temperature_k == 310.15
     assert profile.reference == ""
+    assert profile.label == "blood_plasma"
+
+
+def test_compartment_profile_custom_label() -> None:
+    """Verify explicit display labels are preserved."""
+    profile = CompartmentProfile(
+        name="acidic_tme",
+        ph=6.5,
+        ionic_strength_m=0.15,
+        label="Acidic Tumor Microenvironment",
+    )
+    assert profile.label == "Acidic Tumor Microenvironment"
 
 
 def test_compartment_profile_is_frozen() -> None:
