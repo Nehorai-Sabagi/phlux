@@ -11,3 +11,7 @@ __pycache__/
 # OS & editor artifacts
 .DS_Store
 .vscode/
+# Python packaging / build artifacts
+*.egg-info/
+build/
+dist/
