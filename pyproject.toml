@@ -8,7 +8,9 @@ version = "0.1.0"
 description = "Biophysical electrostatic translocation engine for proteins across cellular compartments"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "numpy>=2.0",
+]
 
 [project.optional-dependencies]
 dev = [
