@@ -1,5 +1,13 @@
 # 🧬 pHLUX
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/a8469bb8-ef31-4b86-93f0-039cfc3ca57e">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/a8469bb8-ef31-4b86-93f0-039cfc3ca57e">
+    <img width="380" height="380" alt="pHLUX SEISMA Live pH Translocation" src="https://github.com/user-attachments/assets/a8469bb8-ef31-4b86-93f0-039cfc3ca57e">
+  </picture>
+</div>
+
 **High-Throughput Biophysical Intelligence Platform for Protein Electrostatic Translocation Analysis**
 
 [![CI](https://github.com/Nehorai-Sabagi/phlux/actions/workflows/ci.yml/badge.svg)](https://github.com/Nehorai-Sabagi/phlux/actions/workflows/ci.yml)
